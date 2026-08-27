@@ -12,7 +12,7 @@ import numpy as np
 
 # Read the Superstore dataset from the CSV file.
 # "latin1" is used because the dataset may contain special characters.
-df = pd.read_csv("AI_journey/sales-data-analysis/data/Sample_Superstore.csv", encoding="latin1")
+df = pd.read_csv("sales-data-analysis/data/Sample_Superstore.csv", encoding="latin1")
 
 # ============================================================
 # 3. DATA INSPECTION
