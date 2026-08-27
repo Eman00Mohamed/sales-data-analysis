@@ -19,7 +19,7 @@ st.set_page_config(
 
 # Load the Superstore dataset.
 df = pd.read_csv(
-    "sales-data-analysis/data/Sample_Superstore.csv",
+    "data/Sample_Superstore.csv",
     encoding="latin1"
 )
 
