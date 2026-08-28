@@ -37,7 +37,7 @@ st.markdown("""
 # ============================================================
 @st.cache_data
 def load_data():
-    file_path = "AI_journey/sales-data-analysis/data/Sample_Superstore.csv"
+    file_path = "data/Sample_Superstore.csv"
     df = pd.read_csv(file_path, encoding="latin1")
     
     # Preprocessing
