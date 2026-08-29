@@ -302,7 +302,7 @@ plt.bar(category_sales.index, category_sales.values)
 plt.title("Total Sales by Category")
 plt.xlabel("Category")
 plt.ylabel("Sales")
-plt.savefig(f"AI_journey/sales-data-analysis/visualizations/sales_by_category.png", dpi=150)
+plt.savefig(f"visualizations/sales_by_category.png", dpi=150)
 plt.show()
 
 
@@ -318,7 +318,7 @@ plt.bar(region_sales.index, region_sales.values)
 plt.title("Total Sales by Region")
 plt.xlabel("Region")
 plt.ylabel("Sales")
-plt.savefig(f"AI_journey/sales-data-analysis/visualizations/sales_by_region.png", dpi=150)
+plt.savefig(f"visualizations/sales_by_region.png", dpi=150)
 plt.show()
 
 
@@ -335,7 +335,7 @@ plt.title("Sales and Profit by Year")
 plt.xlabel("Year")
 plt.ylabel("Amount")
 plt.xticks(rotation=0)
-plt.savefig(f"AI_journey/sales-data-analysis/visualizations/sales_profit_by_year.png", dpi=150)
+plt.savefig(f"visualizations/sales_profit_by_year.png", dpi=150)
 plt.show()
 
 
@@ -351,7 +351,7 @@ plt.bar(category_profit.index, category_profit.values)
 plt.title("Total Profit by Category")
 plt.xlabel("Category")
 plt.ylabel("Profit")
-plt.savefig(f"AI_journey/sales-data-analysis/visualizations/profit_by_category.png", dpi=150)
+plt.savefig(f"visualizations/profit_by_category.png", dpi=150)
 plt.show()
 
 
@@ -375,7 +375,7 @@ plt.plot(
 plt.title("Average Profit by Discount")
 plt.xlabel("Discount")
 plt.ylabel("Average Profit")
-plt.savefig(f"AI_journey/sales-data-analysis/visualizations/avg_profit_by_discount.png", dpi=150)
+plt.savefig(f"visualizations/avg_profit_by_discount.png", dpi=150)
 plt.show()
 
 
@@ -391,7 +391,7 @@ plt.bar(segment_sales.index, segment_sales.values)
 plt.title("Total Sales by Segment")
 plt.xlabel("Segment")
 plt.ylabel("Sales")
-plt.savefig(f"AI_journey/sales-data-analysis/visualizations/sales_by_segment.png", dpi=150)
+plt.savefig(f"visualizations/sales_by_segment.png", dpi=150)
 plt.show()
 
 
@@ -410,7 +410,7 @@ plt.title("Monthly Sales Trend")
 plt.xlabel("Month")
 plt.ylabel("Sales")
 plt.xticks(range(1, 13))
-plt.savefig(f"AI_journey/sales-data-analysis/visualizations/monthly_sales_trend.png", dpi=150)
+plt.savefig(f"visualizations/monthly_sales_trend.png", dpi=150)
 plt.show()
 
 
@@ -433,5 +433,5 @@ plt.xlabel("Sub-Category")
 plt.ylabel("Sales")
 plt.xticks(rotation=45, ha="right")
 plt.tight_layout()
-plt.savefig(f"AI_journey/sales-data-analysis/visualizations/top10_subcategories.png", dpi=150)
+plt.savefig(f"visualizations/top10_subcategories.png", dpi=150)
 plt.show()
