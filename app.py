@@ -231,7 +231,7 @@ with tab4:
     st.write(f"Showing {len(df)} records based on active filters.")
     
     st.dataframe(
-        df[["Order ID", "Order Date", "Ship Date", "Category", "Sub-Category", "Region", "State", "Sales", "Profit", "Discount"]],
+        df[["Order ID", "Order Date", "Ship Date", "Category", "Sub-Category", "Region", "State", "Sales", "Profit", "Discount"]].head(20),
         use_container_width=True
     )
     
